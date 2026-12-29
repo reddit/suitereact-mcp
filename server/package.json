@@ -12,12 +12,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "axios": "^1.15.0",
+    "axios": "^1.23.0",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^5.3.0",
-    "qs": "^6.16.1",
-    "ramda": "^0.32.0"
+    "qs": "^6.17.2",
+    "ramda": "^0.33.0"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
